@@ -120,7 +120,7 @@ export default function Home() {
             Jonathan David Cruz
           </h1>
           <p className="max-w-xl text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Nearly 3 years building backend systems and automating manual
+            Spent the last 3 years building backend systems and automating manual
             workflows, including an internal Claude-based AI agent that
             handles support tickets. Now focused on software, AI, and
             automation engineering roles.
@@ -147,7 +147,7 @@ export default function Home() {
             About
           </h2>
           <p className="max-w-xl leading-8 text-zinc-700 dark:text-zinc-300">
-            I spent nearly three years as a Software Administrator
+            I spent the last three years as a Software Administrator
             (functionally a software engineer) at Friedman Vartolo LLP, a law
             firm, building backend systems with Python, SQL, FastAPI, and
             Azure. I co-built an internal Claude-based AI agent that matches
