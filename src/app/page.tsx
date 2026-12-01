@@ -50,7 +50,7 @@ const projects = [
 ];
 
 const experience = {
-  title: "AI & Automation Engineer (Software Administrator)",
+  title: "Software Engineer, AI & Automation (Software Administrator)",
   company: "Friedman Vartolo LLP",
   location: "Garden City, NY",
   dates: "Dec 2023 – Oct 2026",
