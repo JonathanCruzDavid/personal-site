@@ -84,8 +84,8 @@ const upcoming = [
 const skills = [
   { group: "Languages", items: ["Python", "SQL", "JavaScript", "TypeScript", "C++"] },
   { group: "AI & Automation", items: ["Claude API", "RAG", "LLM Evaluation", "Prompt Engineering", "Azure Document Intelligence", "Playwright", "GitHub Copilot", "OpenAI Codex", "Gemini"] },
-  { group: "Web / Backend", items: ["FastAPI", "REST APIs", "React", "Next.js", "Streamlit", "Supabase", "Vite"] },
-  { group: "Databases", items: ["MySQL", "PostgreSQL", "Redis", "MongoDB"] },
+  { group: "Web / Backend", items: ["FastAPI", "REST APIs", "React", "Next.js", "Streamlit", "Supabase"] },
+  { group: "Databases", items: ["MySQL", "PostgreSQL"] },
   { group: "Cloud & DevOps", items: ["Azure", "Vercel", "Docker", "CI/CD (YAML pipelines)", "Git", "Doppler"] },
   { group: "Spoken Languages", items: ["English", "Spanish (fluent)"] },
 ];
