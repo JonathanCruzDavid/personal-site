@@ -108,7 +108,7 @@ export default function Home() {
       <main className="mx-auto flex w-full max-w-3xl flex-1 flex-col gap-24 px-6 py-20">
         <section className="flex flex-col gap-4">
           <Image
-            src="/jonathan.png"
+            src="/jonathan.jpg"
             alt="Jonathan Cruz"
             width={96}
             height={96}
@@ -147,10 +147,10 @@ export default function Home() {
             About
           </h2>
           <p className="max-w-xl leading-8 text-zinc-700 dark:text-zinc-300">
-            I spent the last three years as a Software Administrator
-            (functionally a software engineer) at Friedman Vartolo LLP, a law
-            firm, building backend systems with Python, SQL, FastAPI, and
-            Azure. I co-built an internal Claude-based AI agent that matches
+            I spent the last three years as a Software Engineer, AI &amp;
+            Automation (official title: Software Administrator) at Friedman
+            Vartolo LLP, a law firm, building backend systems with Python,
+            SQL, FastAPI, and Azure. I co-built an internal Claude-based AI agent that matches
             new tickets against 2,000+ past ones and carries out approved
             tasks through Playwright, and built an automation dashboard that
             saved the firm 479+ hours of manual entry in 2026. I also trained an
@@ -364,7 +364,7 @@ export default function Home() {
               davidcruzjonathan@gmail.com
             </a>
             <a
-              href="https://www.linkedin.com/in/jonathan-cruz-49460b1b2/"
+              href="https://www.linkedin.com/in/jonathancruzdavid/"
               target="_blank"
               rel="noopener noreferrer"
               className="underline underline-offset-4 hover:text-foreground"
